@@ -12,5 +12,10 @@ export default defineNuxtConfig({
     }
   },
 
-  modules: ["nitro-cloudflare-dev"]
+  modules: [
+    "nitro-cloudflare-dev",
+    "@pinia/nuxt",
+    "@nuxtjs/i18n",
+    "@nuxtjs/tailwindcss"
+  ]
 })
